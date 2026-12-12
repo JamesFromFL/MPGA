@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">MAKE PROJECT GREAT AGAIN</title>
+  <desc id="banner-desc">P2RT / PHASE 2 ROLLBACK TOOL. The P2R badge on a toy factory sign beside a mechanical claw and a wooden star block.</desc>
+  <defs>
+    <linearGradient id="enamel" x2="0" y2="1">
+      <stop stop-color="#19354a"/><stop offset="0.54" stop-color="#0d1f32"/><stop offset="1" stop-color="#0d1826"/>
+    </linearGradient>
+    <linearGradient id="red-panel" x2="0.3" y2="1">
+      <stop stop-color="#ff7159"/><stop offset="0.63" stop-color="#ff5656"/><stop offset="1" stop-color="#c63245"/>
+    </linearGradient>
+    <linearGradient id="yellow-ink" x2="0" y2="1">
+      <stop stop-color="#ffdb63"/><stop offset="1" stop-color="#ffbf34"/>
+    </linearGradient>
+    <pattern id="halftone" width="9" height="9" patternUnits="userSpaceOnUse">
+      <circle cx="2.25" cy="2.25" r="1.25" fill="#040f1b"/><circle cx="6.75" cy="6.75" r="1.25" fill="#040f1b"/>
+    </pattern>
+    <pattern id="belt-texture" width="18" height="14" patternUnits="userSpaceOnUse" patternTransform="skewX(-35)">
+      <path fill="#3a6172" d="M0 0h12v14H0z"/>
+    </pattern>
+    <pattern id="caution" width="32" height="20" patternUnits="userSpaceOnUse" patternTransform="skewX(-34)">
+      <path fill="#ffcd44" d="M0 0h17v20H0z"/>
+    </pattern>
+    <clipPath id="bounds"><rect width="1200" height="300" rx="21"/></clipPath>
+    <clipPath id="sun-panel"><path d="M0 0H354L270 300H0Z"/></clipPath>
+    <g id="rivet">
+      <circle r="6.6" fill="#07131f"/><circle r="4.5" cy="-1" fill="#7696a7"/>
+      <path d="M-2.5 1.5 2.5-3.5" stroke="#243c4f" stroke-width="2.3"/>
+    </g>
+    <g id="roller">
+      <circle r="14" fill="#274357" stroke="#07131f" stroke-width="3"/>
+      <circle r="7.5" fill="#698a9d"/><circle r="3" fill="#102538"/>
+      <path d="M-10-5Q-7-11 0-11" fill="none" stroke="#92b1b9" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <path id="spark" d="M0-15Q2-2 12 0Q2 2 0 15Q-2 2-12 0Q-2-2 0-15Z"/>
+    <!-- Hand-drawn block lettering keeps the headline independent of local fonts. -->
+    <path id="glyph-M" d="M0 67 1 1 22 0 32 27 43 0 63 1 64 66 46 67 46 29 35 54 28 54 17 29 18 66Z"/>
+    <path id="glyph-A" d="M0 66 16 1 40 0 56 66 37 67 35 55 20 55 18 67ZM22 41H33L27 16Z"/>
+    <path id="glyph-K" d="M1 67 0 1 18 0 18 26 34 0 53 1 33 30 53 65 33 67 21 44 18 49 19 66Z"/>
+    <path id="glyph-E" d="M1 67 0 1 45 0 46 15 18 15 18 25 41 25 41 40 18 40 18 51 46 51 46 66Z"/>
+    <path id="glyph-P" d="M1 67 0 1 25 0Q50 -1 50 22Q51 46 26 46H19L19 66ZM18 15V32H23Q32 32 32 23T23 15Z"/>
+    <path id="glyph-R" d="M0 67 1 1 26 0Q51 -1 51 21Q51 35 41 40L53 65 33 67 23 44 18 44 18 66ZM18 15V30H25Q33 30 33 22T25 15Z"/>
+    <path id="glyph-O" d="M0 35Q-1 0 27 0Q55 -1 55 32Q56 67 28 67Q1 68 0 35ZM18 32Q18 52 27 52Q37 52 37 36Q38 15 28 15Q18 15 18 32Z"/>
+    <path id="glyph-J" d="M1 39 17 38Q17 53 23 52Q29 52 28 41L27 15 15 15 15 1 45 0V43Q46 67 23 67Q-1 68 1 39Z"/>
+    <path id="glyph-C" d="M51 24 34 26Q33 14 26 15Q17 15 18 34Q17 53 27 52Q34 52 35 40L51 43Q49 67 26 67Q0 67 0 34Q-1 1 26 0Q48 -1 51 24Z"/>
+    <path id="glyph-T" d="M0 1 49 0 50 17 34 17 35 66 16 67 16 17 1 18Z"/>
+    <path id="glyph-G" d="M53 21 36 24Q34 14 27 15Q17 15 18 34Q18 53 29 52Q37 52 37 42L27 42 27 29 54 28 54 65 43 66 41 61Q37 67 25 67Q0 67 0 34Q-1 1 27 0Q48 -1 53 21Z"/>
+    <path id="glyph-I" d="M0 1 28 0 28 13 23 13 23 53 29 53 29 66 0 67 0 54 5 54 5 14 0 14Z"/>
+    <path id="glyph-N" d="M1 67 0 1 19 0 37 34 36 1 53 0 54 66 36 67 17 32 18 66Z"/>
+    <g id="first-line" fill-rule="evenodd" aria-label="MAKE PROJECT">
+      <use xlink:href="#glyph-M" x="0"/>
+      <use xlink:href="#glyph-A" x="69"/>
+      <use xlink:href="#glyph-K" x="130"/>
+      <use xlink:href="#glyph-E" x="188"/>
+      <use xlink:href="#glyph-P" x="258"/>
+      <use xlink:href="#glyph-R" x="313"/>
+      <use xlink:href="#glyph-O" x="371"/>
+      <use xlink:href="#glyph-J" x="431"/>
+      <use xlink:href="#glyph-E" x="481"/>
+      <use xlink:href="#glyph-C" x="532"/>
+      <use xlink:href="#glyph-T" x="588"/>
+    </g>
+    <g id="second-line" fill-rule="evenodd" aria-label="GREAT AGAIN">
+      <use xlink:href="#glyph-G" x="0"/>
+      <use xlink:href="#glyph-R" x="60"/>
+      <use xlink:href="#glyph-E" x="118"/>
+      <use xlink:href="#glyph-A" x="169"/>
+      <use xlink:href="#glyph-T" x="230"/>
+      <use xlink:href="#glyph-A" x="304"/>
+      <use xlink:href="#glyph-G" x="365"/>
+      <use xlink:href="#glyph-A" x="425"/>
+      <use xlink:href="#glyph-I" x="486"/>
+      <use xlink:href="#glyph-N" x="520"/>
+    </g>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <path fill="url(#enamel)" d="M0 0H1200V300H0Z"/>
+    <path fill="url(#halftone)" opacity=".32" d="M0 0H1200V300H0Z"/>
+    <path fill="none" stroke="#36586a" stroke-width="2" d="M305 12H1170Q1188 12 1188 30V272Q1188 288 1170 288H232"/>
+    <path fill="#0a1522" d="M0 0H364L280 300H0Z"/>
+    <g clip-path="url(#sun-panel)">
+      <path fill="url(#red-panel)" d="M0 0H360V300H0Z"/>
+      <path fill="#ffb04b" opacity=".52" d="M172 155 0 7V0H38ZM172 155 88 0H128ZM172 155 190 0H231ZM172 155 290 0H350ZM172 155 351 48V89ZM172 155 335 146V183ZM172 155 311 219V280ZM172 155 277 300H229ZM172 155 173 300H131ZM172 155 76 300H15ZM172 155 0 269V210ZM172 155 0 153V108Z"/>
+      <path fill="url(#halftone)" opacity=".23" d="M0 0H360V300H0Z"/>
+      <path d="M324 0H354L270 300H240Z" fill="#0d1826" opacity=".15"/>
+      <path d="M348 0 264 300" stroke="#ffcd44" stroke-width="6"/>
+    </g>
+    <use xlink:href="#rivet" x="21" y="21"/><use xlink:href="#rivet" x="21" y="279"/>
+    <use xlink:href="#rivet" x="1175" y="25"/><use xlink:href="#rivet" x="300" y="276"/>
+    <use xlink:href="#spark" transform="translate(36 66) scale(.74)" fill="#fff1cf"/>
+    <use xlink:href="#spark" transform="translate(305 31) scale(.83)" fill="#fff1cf"/>
+    <use xlink:href="#spark" transform="translate(43 243) scale(.54)" fill="#fff1cf"/>
+    <!-- The application mark is embedded here, with no external image references. -->
+    <g transform="rotate(-6 168 148)">
+      <rect x="53" y="37" width="237" height="232" rx="46" fill="#7c2135" opacity=".78"/>
+      <svg x="44" y="20" width="247" height="247" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256">
+        <defs>
+          <linearGradient id="case" x2="0" y2="1">
+            <stop stop-color="#264969"/><stop offset=".68" stop-color="#112538"/><stop offset="1" stop-color="#071725"/>
+          </linearGradient>
+          <pattern id="warning" width="34" height="28" patternUnits="userSpaceOnUse" patternTransform="skewX(-37)">
+            <path fill="#ffc643" d="M0 0h18v28H0z"/>
+          </pattern>
+          <path id="p" fill-rule="evenodd" d="M15 69L53 65Q91 61 91 103Q92 140 54 144L48 145L48 179L18 181ZM46 93L47 119L54 118Q65 117 64 104Q63 91 53 92Z"/>
+          <path id="two" d="M91 89Q91 56 130 56Q167 56 167 91Q167 111 146 133L121 157L164 157L165 186L86 186L86 163Q89 148 116 121L130 106Q143 90 132 84Q120 78 116 99L91 99Z"/>
+          <path id="r" fill-rule="evenodd" d="M164 74L202 72Q239 72 238 108Q238 132 221 140L243 177L210 181L193 146L193 179L165 179ZM192 98L192 122L200 122Q211 120 211 109Q211 97 199 98Z"/>
+          <g id="letters" stroke-linejoin="round">
+            <use xlink:href="#p" transform="rotate(-5 50 120)"/>
+            <use xlink:href="#r" transform="rotate(6 199 120)"/>
+            <use xlink:href="#two" transform="rotate(-2 127 120)"/>
+          </g>
+          <g id="bolt"><circle r="7" fill="#07111e"/><circle cy="-1" r="5" fill="#94adbb"/><path d="M-3 2l6-6" stroke="#365169" stroke-width="2.5"/></g>
+        </defs>
+        <rect x="4" y="5" width="248" height="247" rx="47" fill="#060e1b"/>
+        <rect x="9" y="9" width="238" height="230" rx="42" fill="url(#case)" stroke="#4e7388" stroke-width="4"/>
+        <path fill="url(#warning)" d="M52 22H204V37H52ZM52 206H204V221H52Z"/>
+        <use xlink:href="#bolt" x="35" y="31"/><use xlink:href="#bolt" x="221" y="31"/>
+        <use xlink:href="#bolt" x="35" y="215"/><use xlink:href="#bolt" x="221" y="215"/>
+        <g transform="translate(7 2) scale(.94 .97)">
+          <use xlink:href="#letters" stroke="#070d17" stroke-width="13" transform="translate(0 7)"/>
+          <use xlink:href="#letters" stroke="#fff0c7" stroke-width="11"/>
+          <use xlink:href="#letters" stroke="#080f20" stroke-width="6"/>
+          <use xlink:href="#p" transform="rotate(-5 50 120)" fill="#ffd247"/>
+          <use xlink:href="#r" transform="rotate(6 199 120)" fill="#43dce6"/>
+          <use xlink:href="#two" transform="rotate(-2 127 120)" fill="#ff5350" stroke="#0c1324" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M18 83L18 76L42 71M101 80Q109 63 131 63M175 91L176 78L196 78" stroke="white" stroke-linecap="round" opacity=".76" stroke-width="5" fill="none"/>
+        </g>
+      </svg>
+    </g>
+    <!-- Raised enamel headline. -->
+    <g transform="translate(377 54) skewY(-1.8) skewX(-4)" stroke-linejoin="round">
+      <g>
+        <use xlink:href="#first-line" y="7" fill="#06101d" stroke="#06101d" stroke-width="10"/>
+        <use xlink:href="#first-line" fill="#06101d" stroke="#06101d" stroke-width="8"/>
+        <use xlink:href="#first-line" y="5" fill="#29a8b6" stroke="#29a8b6" stroke-width="1.5"/>
+        <use xlink:href="#first-line" fill="#fff3d6" stroke="#fff3d6" stroke-width="1.3"/>
+      </g>
+      <g transform="translate(-13 86) scale(1.115 1.05)">
+        <use xlink:href="#second-line" y="7" fill="#06101d" stroke="#06101d" stroke-width="10"/>
+        <use xlink:href="#second-line" fill="#06101d" stroke="#06101d" stroke-width="8"/>
+        <use xlink:href="#second-line" y="5" fill="#ff5656" stroke="#ff5656" stroke-width="1.5"/>
+        <use xlink:href="#second-line" fill="url(#yellow-ink)" stroke="#ffcd44" stroke-width="1.3"/>
+      </g>
+    </g>
+    <g transform="translate(344 260) skewY(-1.8)" font-family="Liberation Mono, Courier New, monospace" font-size="26" font-weight="700" letter-spacing="4">
+      <text fill="#51dce5" xml:space="preserve">P2RT<tspan fill="#ff5656">   /   </tspan><tspan fill="#fff3d6">PHASE 2 ROLLBACK TOOL</tspan></text>
+    </g>
+    <!-- A jointed grabber hangs above the toy conveyor. -->
+    <g transform="translate(1106 0)" stroke="#06111d" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-9-10H9V65H-9Z" fill="#3c6c82" stroke-width="6"/>
+      <path d="M-3-3V64" stroke="#8bb9bf" stroke-width="4"/>
+      <path d="M-16 44H16V73H-16Z" fill="#315162" stroke-width="5"/>
+      <path d="M-13 49H12M-13 56H12" stroke="#92b4b8" stroke-width="3"/>
+      <g fill="#51dce5" stroke-width="5">
+        <path d="M-18 86-53 121-49 153-29 170-36 145-35 128-5 102Z"/>
+        <path d="M18 86 53 121 49 153 29 170 36 145 35 128 5 102Z"/>
+      </g>
+      <path d="M-21 95-47 123-45 147M24 98 47 123" fill="none" stroke="#c4fff2" stroke-width="3"/>
+      <path d="M-29 70Q-29 62-21 62H21Q29 62 29 70V92L16 106H-16L-29 92Z" fill="#e68531" stroke-width="6"/>
+      <path d="M-26 70Q-26 65-20 65H20Q26 65 26 70V89L13 99H-13L-26 89Z" fill="#ffcd44" stroke="none"/>
+      <path d="M-22 75V70H14" fill="none" stroke="#fff1b1" stroke-width="4"/>
+      <circle cy="88" r="10" fill="#ff5656" stroke-width="4"/><path d="M-4 86 0 83" stroke="#ffefa8" stroke-width="3"/>
+      <path d="M-66 157-73 163M65 157 73 163M-62 174-69 184M61 174 68 183" stroke="#ffcd44" stroke-width="4"/>
+    </g>
+    <use xlink:href="#spark" transform="translate(1048 65) scale(.87)" fill="#ffcd44"/>
+    <use xlink:href="#spark" transform="translate(1166 88) scale(.53)" fill="#ff5656"/>
+    <use xlink:href="#spark" transform="translate(1019 220) scale(.68)" fill="#51dce5"/>
+    <g transform="translate(1104 215) rotate(8)" stroke="#071320" stroke-width="5" stroke-linejoin="round">
+      <path fill="#e03e45" d="M-34-29-20-40H36L40 20 26 33H-34Z"/>
+      <path fill="#ff9e67" d="M-34-29-20-40H36L24-29Z"/>
+      <path fill="#ff5656" d="M-34-29H25V33H-34Z"/>
+      <path d="M-28-15V-23H13" stroke="#ffbaa1" stroke-width="3" stroke-linecap="round" fill="none"/>
+      <path d="M-5-17 1-4 16-3 5 7 8 21-5 14-18 21-15 7-26-3-11-4Z" stroke-width="3" fill="#ffcd44"/>
+    </g>
+    <g>
+      <path d="M1206 257H1004Q982 257 982 278T1004 299H1206Z" fill="#0c1a29" stroke="#05111e" stroke-width="6"/>
+      <path d="M1200 258H1000Q984 258 984 278" stroke="#65899a" stroke-width="4" fill="none"/>
+      <path d="M1001 260H1200V269H1001Z" fill="url(#belt-texture)"/>
+      <use xlink:href="#roller" x="1006" y="280"/><use xlink:href="#roller" x="1042" y="280"/>
+      <use xlink:href="#roller" x="1078" y="280"/><use xlink:href="#roller" x="1114" y="280"/>
+      <use xlink:href="#roller" x="1150" y="280"/><use xlink:href="#roller" x="1186" y="280"/>
+    </g>
+    <path fill="url(#caution)" d="M342 280 349 270H969L962 280Z"/>
+  </g>
+</svg>

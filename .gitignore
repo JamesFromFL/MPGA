@@ -1,0 +1,9 @@
+/dist/
+*.test.exe
+/coverage.out
+__pycache__/
+.DS_Store
+Thumbs.db
+/downloads/.p2rt-build.*/
+/squashfs-root/
+/p2rt

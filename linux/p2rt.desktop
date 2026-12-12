@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=P2RT
+GenericName=Phase 2 Rollback Tool
+Comment=Switch Project Playtime builds and manage local player settings
+Exec=p2rt
+Icon=p2rt
+Terminal=false
+Categories=Utility;
+Keywords=Project Playtime;MPGA;Steam;Rollback;Backup;
+StartupNotify=true

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="case" x2="0" y2="1">
+      <stop stop-color="#264969"/><stop offset=".68" stop-color="#112538"/><stop offset="1" stop-color="#071725"/>
+    </linearGradient>
+    <pattern id="warning" width="34" height="28" patternUnits="userSpaceOnUse" patternTransform="skewX(-37)">
+      <path fill="#ffc643" d="M0 0h18v28H0z"/>
+    </pattern>
+    <path id="p" fill-rule="evenodd" d="M15 69L53 65Q91 61 91 103Q92 140 54 144L48 145L48 179L18 181ZM46 93L47 119L54 118Q65 117 64 104Q63 91 53 92Z"/>
+    <path id="two" d="M91 89Q91 56 130 56Q167 56 167 91Q167 111 146 133L121 157L164 157L165 186L86 186L86 163Q89 148 116 121L130 106Q143 90 132 84Q120 78 116 99L91 99Z"/>
+    <path id="r" fill-rule="evenodd" d="M164 74L202 72Q239 72 238 108Q238 132 221 140L243 177L210 181L193 146L193 179L165 179ZM192 98L192 122L200 122Q211 120 211 109Q211 97 199 98Z"/>
+    <g id="letters" stroke-linejoin="round">
+      <use xlink:href="#p" transform="rotate(-5 50 120)"/>
+      <use xlink:href="#r" transform="rotate(6 199 120)"/>
+      <use xlink:href="#two" transform="rotate(-2 127 120)"/>
+    </g>
+    <g id="bolt"><circle r="7" fill="#07111e"/><circle cy="-1" r="5" fill="#94adbb"/><path d="M-3 2l6-6" stroke="#365169" stroke-width="2.5"/></g>
+  </defs>
+  <rect x="4" y="5" width="248" height="247" rx="47" fill="#060e1b"/>
+  <rect x="9" y="9" width="238" height="230" rx="42" fill="url(#case)" stroke="#4e7388" stroke-width="4"/>
+  <path fill="url(#warning)" d="M52 22H204V37H52ZM52 206H204V221H52Z"/>
+  <use xlink:href="#bolt" x="35" y="31"/><use xlink:href="#bolt" x="221" y="31"/>
+  <use xlink:href="#bolt" x="35" y="215"/><use xlink:href="#bolt" x="221" y="215"/>
+  <g transform="translate(7 2) scale(.94 .97)">
+    <use xlink:href="#letters" stroke="#070d17" stroke-width="13" transform="translate(0 7)"/>
+    <use xlink:href="#letters" stroke="#fff0c7" stroke-width="11"/>
+    <use xlink:href="#letters" stroke="#080f20" stroke-width="6"/>
+    <use xlink:href="#p" transform="rotate(-5 50 120)" fill="#ffd247"/>
+    <use xlink:href="#r" transform="rotate(6 199 120)" fill="#43dce6"/>
+    <use xlink:href="#two" transform="rotate(-2 127 120)" fill="#ff5350" stroke="#0c1324" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M18 83L18 76L42 71M101 80Q109 63 131 63M175 91L176 78L196 78" stroke="white" stroke-linecap="round" opacity=".76" stroke-width="5" fill="none"/>
+  </g>
+</svg>

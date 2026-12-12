@@ -1,0 +1,53 @@
+/* P2RT • the same factory floor palette as the Windows edition */
+* { font-family: "Inter", "Noto Sans", "DejaVu Sans", sans-serif; font-size: 15px; }
+window, dialog, messagedialog, .sheet { background-color: #0b1724; color: #f8f5ec; }
+label { color: #f8f5ec; }
+.banner { background-color: #15283c; padding: 12px 24px; }
+.kicker, .category, .tag, .signal { font-size: 13px; font-weight: 800; letter-spacing: 0.7px; }
+.kicker, .signal { color: #ffcf48; }
+.category, .tag { color: #56e1ec; }
+.tag { background: #081421; border-radius: 8px; padding: 10px 14px; }
+.title { font-size: 26px; font-weight: 900; letter-spacing: 0.2px; }
+.sheet { padding: 18px 28px; }
+.status { background-color: #14273a; padding: 13px 28px; border-top: 1px solid #2e465b; }
+.status label, .sub { color: #bdd2e0; font-size: 14px; }
+.head { font-size: 23px; font-weight: 800; }
+.body { font-size: 16px; color: #d7e5ec; }
+.callout { padding: 13px 15px; border: 1px solid #3d576c; border-radius: 8px; background: #172b40; }
+.path { font-weight: bold; font-size: 14px; }
+button, combobox button {
+  border: 1px solid #38556c; background: #1c3349; border-radius: 9px;
+  color: #f8f5ec; box-shadow: none; text-shadow: none;
+  padding: 7px 15px; min-height: 26px; font-weight: bold;
+}
+button label { font-weight: bold; }
+button:hover, combobox button:hover { background: #264762; border-color: #58dce7; }
+button:active { background: #315777; }
+button:focus { outline: 2px dashed #50dce8; outline-offset: -5px; }
+button.primary { background: #ffcf48; border-color: #ffcf48; }
+button.primary:hover { background: #ffdf7b; }
+button.primary label { color: #0b1724; font-weight: 800; }
+button.primary:focus { outline-color: #273b4c; }
+button:disabled { opacity: 0.5; }
+button.card { padding: 10px 14px; border-width: 2px; min-height: 64px; border-radius: 13px; }
+button.card .cardtitle { font-size: 21px; font-weight: 800; }
+button.card .sub { font-size: 15px; font-weight: normal; }
+button.card.gold:hover, button.card.gold:focus { border-color: #ffcf48; }
+button.card.coral:hover, button.card.coral:focus { border-color: #ff7267; }
+button.card:focus { outline: none; }
+button.card .arrow { font-size: 34px; }
+.gold .arrow { color: #ffcf48; }
+.aqua .arrow { color: #55dce7; }
+.coral .arrow { color: #ff7267; }
+entry, textview text, textview, .command {
+  background: #08131f; color: #e6f4fb; caret-color: #ffcf48; box-shadow: none;
+}
+entry, .command, scrolledwindow.ini { border: 1px solid #3b566b; border-radius: 7px; padding: 8px 10px; }
+entry:focus, scrolledwindow.ini:focus { border-color: #55dce7; }
+.command, textview, textview text { font-family: "DejaVu Sans Mono", monospace; font-size: 14px; }
+.command { color: #64e6ed; }
+selection, textview text selection, entry selection { background: #296078; color: white; }
+menu, menuitem { background: #162a3f; color: white; }
+menuitem:hover { background: #34607c; }
+progressbar progress { background: #52dce7; min-height: 12px; border: none; }
+progressbar trough { background: #1c3349; border: none; min-height: 12px; }

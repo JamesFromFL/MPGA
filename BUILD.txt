@@ -1,0 +1,73 @@
+Building P2RT 2.0.0
+
+Use Go 1.25 or later with the pinned golang.org/x/sys dependency.
+The Windows executable uses Go 1.27.5 for Windows x64 and requires no C
+compiler or installed runtime. The Linux app uses cgo and GTK 3.24. Close Steam and Project: Playtime
+before running the Windows tests. All test paths use synthetic fixtures.
+
+Windows PowerShell
+  go mod download
+  go mod verify
+  go test ./...
+  go vet ./...
+  $env:GOOS = 'windows'
+  $env:GOARCH = 'amd64'
+  $env:CGO_ENABLED = '0'
+  go build -trimpath -buildvcs=false -ldflags='-s -w -H=windowsgui' -o dist/P2RT.exe .
+
+Linux x86-64 and Steam Deck
+  Install Go, gcc, pkg-config, GTK 3.24 development headers, squashfs-tools
+  with zstd, curl, bash and GNU coreutils. Run as your regular user. On
+  Arch the GTK package is gtk3. Build on Linux, then copy the AppImage to
+  the Deck. No compiler, package installation or root access is needed
+  on a Deck with the standard GTK 3 desktop libraries.
+
+  go mod download
+  go mod verify
+  go test ./...
+  go test -race ./...
+  go vet ./...
+  ./linux/build-appimage.sh
+  ./downloads/P2RT-x86_64.AppImage --appimage-version
+  ./downloads/P2RT-x86_64.AppImage --appimage-extract-and-run
+
+The build script fetches the official type 2 x86-64 runtime from GitHub
+asset 657374641 and enforces a pinned SHA-256. An offline build can set
+P2RT_RUNTIME=/absolute/path/to/runtime-x86_64 to the same verified bytes.
+The runtime license is in linux/AppImage-LICENSE.txt and inside the image.
+The build checks the ELF offset, SquashFS magic and extracted executable.
+The shipped Linux binary needs glibc 2.34 and the host GTK 3.24 stack.
+Check readelf --version-info on usr/bin/p2rt if changing the build host.
+Changes to a newer compiler or host library can raise the minimum version.
+
+Cross-compile Windows on Linux
+  GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go vet ./...
+  GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go build -trimpath -buildvcs=false -ldflags='-s -w -H=windowsgui' -o dist/P2RT.exe .
+
+The checked-in Windows resource object includes the P2R icon, the
+asInvoker application manifest and product metadata. To regenerate it,
+run python3 resources/build.py with rsvg-convert, llvm-windres and clang
+on PATH, then rebuild the executable. The source mark is resources/mark.svg.
+
+Run python3 package_release.py with both builds present to create the player ZIP,
+SHA-256 checksums and the full project archive. The packaging script uses
+an explicit file list. Never include Steam, game or user data.
+
+Verification before distribution
+  1. Check the consent and missing-library screens in a fresh Windows user.
+  2. Use a licensed Windows Steam installation to confirm the console handoff,
+     actual July 25 download, availability of its manifest and first launch.
+  3. Check wheel-down and Space in a session. Verify Apply and restore a
+     snapshot after changing local settings.
+  4. Restore the game. Check the original contents and Steam update setting.
+  5. Confirm third-party notices accompany the unsigned executables.
+  6. On Linux use Desktop Mode. Test both native and Flatpak discovery,
+     a registered removable library, the active Proton profile and a
+     second client with a separate profile. Check rescan and Browse.
+  7. Verify the console opens with the right client and that closing
+     Steam leaves P2RT open. Exercise game and profile restores separately.
+     Confirm the saved files and original per-game update setting.
+  8. Run (cd downloads && sha256sum -c SHA256SUMS.txt) after packaging.
+
+The synthetic test suite exercises the local file operations. Neither
+synthetic data nor desktop emulation can establish live game compatibility.
